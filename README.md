@@ -100,3 +100,22 @@ Lexical this (e.g., inside setTimeout, event handlers, or array methods like map
 Normal function → flexible, has its own this, arguments, can be used as constructors.
 
 Arrow function → concise, uses lexical this, no arguments, not suitable for constructors.
+
+
+
+
+
+//Extra Note for me : 
+
+give me the most common ES6 features in js
+
+I have explored these ES6 features. give me 10 practice problem. do not give me answer.
+arrow 
+template literals
+default parameters
+destructuring
+
+
+give me simple problems i am just learning these for the first time.
+
+give me 10 most common ES6 reletad interview questions
